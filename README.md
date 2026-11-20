@@ -11,7 +11,7 @@
 本仓库是一份面向中文用户的 AI 办公工具导航，条目按知识工作任务组织：从委派多步骤工作的 AI 工作台与智能体，到文档、调研、会议和工作流自动化工具。条目描述以公开的官方产品或源码资料为依据；收录同时包含开源与商业产品，分类只反映主要用途，不代表排名、实测或认证。
 
 - **形式：** 单个 Markdown 列表；`README.md` 为中文主版本，`README.en.md` 为英文版本
-- **核验：** 离线校验脚本 `scripts/check_directory.py`，并在 CI 中运行
+- **核验：** 离线校验脚本 `scripts/check_directory.py`，需要时在 CI 中手动运行
 - **许可：** 原创内容采用 CC BY 4.0；所列产品适用各自的许可与条款
 
 ## 目录
@@ -192,11 +192,11 @@ python3 scripts/check_directory.py
 | `python3 scripts/check_directory.py` | 分类标题与顺序、中英两个 README 的产品链接与顺序是否一致、本地 Markdown 链接与标题锚点，以及部分常见跟踪参数；不联网 |
 | `PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s scripts -p 'test_*.py' -v` | 校验脚本自身的单元测试 |
 
-CI 在每次 push 和 pull request 时运行这两条命令（`.github/workflows/check.yml`）；该检查不验证外链是否可访问、产品事实、翻译质量或全部隐私风险，这些需要依据公开来源人工核对。新增或重命名分类时，还要同步更新两份 README 的章节标题和 `scripts/check_directory.py` 中的 `CATEGORY_HEADINGS`。
+CI 只在手动触发时运行这两条命令（`.github/workflows/check.yml`，`workflow_dispatch`），push 和 pull request 都不会自动启动；该检查不验证外链是否可访问、产品事实、翻译质量或全部隐私风险，这些需要依据公开来源人工核对。新增或重命名分类时，还要同步更新两份 README 的章节标题和 `scripts/check_directory.py` 中的 `CATEGORY_HEADINGS`。
 
 ## 生产部署
 
-本仓库没有部署目标、环境变量或发布流水线。内容以 Markdown 保存在 GitHub 上，仓库页面即发布版本：合并到 `main` 后由 GitHub 直接渲染。自动流程只有上面的 CI 校验任务。
+本仓库没有部署目标、环境变量或发布流水线。内容以 Markdown 保存在 GitHub 上，仓库页面即发布版本：合并到 `main` 后由 GitHub 直接渲染。仓库里没有任何自动流程：唯一的 CI 校验任务也需要手动触发。
 
 ## 收录与排序说明
 

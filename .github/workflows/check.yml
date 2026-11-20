@@ -1,8 +1,10 @@
 name: Check directory
 
+# Manual only. Every automatic trigger (push / pull_request / schedule) was
+# removed on 2026-11-20 so nothing in this repository runs on its own. Start it
+# from the Actions tab, or: gh workflow run check.yml --ref main
 on:
-  push:
-  pull_request:
+  workflow_dispatch: {}
 
 permissions:
   contents: read
