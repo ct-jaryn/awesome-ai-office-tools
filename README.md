@@ -161,6 +161,7 @@
 | [Granola](https://www.granola.ai/) | <strong>场景：</strong>会议记录与会后回顾<br><strong>功能：</strong>转写会议、整理笔记，并支持基于会议内容提问。 |
 | [ZoomMate](https://www.zoom.com/en/products/ai-assistant/) | <strong>场景：</strong>会前准备和会后跟进<br><strong>功能：</strong>结合会议上下文起草议程、文档和演示文稿。 |
 | [Otter.ai](https://otter.ai/) | <strong>场景：</strong>会议记录及跟进<br><strong>功能：</strong>会议转录、摘要与待办事项。 |
+| [ReMynd](https://remyndai.com/) | <strong>场景：</strong>个人工作记忆与会议记录<br><strong>功能：</strong>macOS 桌面应用，为你和你的 AI 代理提供本地照片式记忆，支持本地转录和 MCP。 |
 | [Fireflies.ai](https://fireflies.ai/) | <strong>场景：</strong>查找和复盘会议讨论<br><strong>功能：</strong>转录、总结和搜索对话。 |
 | [Fathom](https://www.fathom.ai/) | <strong>场景：</strong>记录实时会议<br><strong>功能：</strong>录制、转录会议并生成摘要。 |
 
