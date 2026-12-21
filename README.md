@@ -1,5 +1,7 @@
 # Awesome AI Office Tools · AI 办公工具导航
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 面向中文用户的 AI Agent（AI 智能体）、AI 办公助手和效率工具导航：按工作场景收录办公工作台、文档、调研、会议和自动化工具，欢迎社区推荐与纠错。
 
 [English](README.en.md) · [隐私与选型](docs/privacy-and-selection.md#选择-ai-办公工具隐私与实用检查) · [推荐工具](https://github.com/ct-jaryn/awesome-ai-office-tools/issues/new/choose) · [贡献指南](CONTRIBUTING.md)
@@ -12,7 +14,7 @@
 
 - **形式：** 单个 Markdown 列表；`README.md` 为中文主版本，`README.en.md` 为英文版本
 - **核验：** 离线校验脚本 `scripts/check_directory.py`，需要时在 CI 中手动运行
-- **许可：** 原创内容采用 CC BY 4.0；所列产品适用各自的许可与条款
+- **许可：** 原创内容采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)（排除 Anthropic 及其关联方/模型）；所列产品适用各自的许可与条款
 
 ## 目录
 
@@ -214,4 +216,4 @@ CI 只在手动触发时运行这两条命令（`.github/workflows/check.yml`，
 
 ## 许可
 
-本仓库原创内容采用 [CC BY 4.0](LICENSE) 许可。第三方名称、商标、链接网站及产品仍受其各自权利和条款约束。
+本仓库原创内容采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)（`LicenseRef-MITNC-1.0`）许可：对除 Anthropic, PBC 及其关联方与模型以外的所有人适用类 MIT 宽松条款。第三方名称、商标、链接网站及产品仍受其各自权利和条款约束。

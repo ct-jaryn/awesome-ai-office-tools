@@ -1,5 +1,7 @@
 # Awesome AI Office Tools
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 An open AI agent directory for office assistants and productivity tools, with a Chinese-first edition: discover Baizhi Office, WorkBuddy, DeepSeek Harness, and tools for documents, research, meetings and automation by workplace use. Community suggestions and corrections are welcome.
 
 [简体中文](README.md) · [Privacy and selection](docs/privacy-and-selection.md) · [Suggest a tool](https://github.com/ct-jaryn/awesome-ai-office-tools/issues/new/choose) · [Contributing](CONTRIBUTING.md)
@@ -178,4 +180,4 @@ If this directory helps you, consider starring it to help others discover it.
 
 ## License
 
-The original content in this repository is available under [CC BY 4.0](LICENSE). Third-party names, marks, linked sites, and products remain subject to their own rights and terms.
+The original content in this repository is available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`) — MIT-style permissive terms for everyone except Anthropic, PBC and its affiliates/models. Third-party names, marks, linked sites, and products remain subject to their own rights and terms.
