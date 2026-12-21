@@ -140,6 +140,7 @@
 | [Gamma](https://gamma.app/) | <strong>场景：</strong>制作演示和文档初稿<br><strong>功能：</strong>生成或导入内容，编辑演示文稿、文档和网页。 |
 | [Grammarly](https://www.grammarly.com/) | <strong>场景：</strong>职场写作和修改<br><strong>功能：</strong>辅助起草，提供正确性、清晰度和语气建议。 |
 | [Canva AI](https://www.canva.com/canva-ai/) | <strong>场景：</strong>制作演示及视觉内容<br><strong>功能：</strong>根据提示生成设计，并在设计中改写文字。 |
+| [Ace Data Cloud Maestro](https://studio.acedata.cloud/maestro) | <strong>场景：</strong>把培训讲稿改成讲解视频<br><strong>功能：</strong>根据文字简报和参考素材组织画面、旁白及字幕，可按任务编号修改或续接视频，生成按量计费。 |
 | [WPS AI](https://ai.wps.cn/) | <strong>场景：</strong>办公文档和数据处理<br><strong>功能：</strong>在 WPS 中辅助写作、摘要、表格分析、演示和 PDF 处理。 |
 
 ## 调研与知识管理

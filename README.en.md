@@ -129,6 +129,7 @@ This project is a product directory, not AI agent software. It lists open-source
 | [Gamma](https://gamma.app/) | <strong>Use:</strong> presentations and document drafts<br><strong>Features:</strong> generate or import content and edit slides, documents, and webpages. |
 | [Grammarly](https://www.grammarly.com/) | <strong>Use:</strong> workplace writing and revision<br><strong>Features:</strong> drafting help and suggestions for correctness, clarity, and tone. |
 | [Canva AI](https://www.canva.com/canva-ai/) | <strong>Use:</strong> presentations and visual content<br><strong>Features:</strong> generate designs from prompts and rewrite text within designs. |
+| [Ace Data Cloud Maestro](https://studio.acedata.cloud/maestro) | <strong>Use:</strong> training videos from a written brief<br><strong>Features:</strong> combines reference media, narration and captions, then lets teams edit or extend a video by task ID. Generation is metered. |
 | [WPS AI](https://ai.wps.cn/) | <strong>Use:</strong> office documents and data<br><strong>Features:</strong> writing, summaries, spreadsheet analysis, presentations, and PDF assistance within WPS. |
 
 ## Research and knowledge
