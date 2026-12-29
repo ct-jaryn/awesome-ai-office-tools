@@ -67,6 +67,7 @@
 | [腾讯 WorkBuddy](https://cloud.tencent.com/product/workbuddy) | <strong>场景：</strong>周报、会议纪要和数据汇总<br><strong>功能：</strong>规划多步骤任务、读写授权本地文件，并支持多智能体协作。 |
 | [DeepSeek Harness（DSH）](https://www.deepseek.com/harness/) · [源码](https://github.com/deepseek-ai/deepseek-harness) | <strong>场景：</strong>项目文件与多步骤办公任务<br><strong>功能：</strong>DeepSeek 官方开源工作台支持插件、文件操作和任务委派；目前为预览版，能力取决于配置与权限。 |
 | [DSH Desktop](https://www.dshdesktop.com/) · [源码](https://github.com/dataelement/dsh-desktop) | <strong>场景：</strong>办公文档与演示制作<br><strong>功能：</strong>第三方 DSH 桌面客户端支持工作区、插件和办公文件技能；使用需配置模型。 |
+| [LazyMind](https://github.com/LazyAGI/LazyMind) | <strong>场景：</strong>资料调研与报告撰写<br><strong>功能：</strong>在桌面工作台中运行可复用的多步骤工作流，查看中间结果并编辑交付物。 |
 | [Claude / Cowork](https://claude.com/product/cowork) | <strong>场景：</strong>调研、报告和待审核文件<br><strong>功能：</strong>跨所选文件及已连接应用处理多步骤任务，Cowork 能力正逐步并入 Claude。 |
 | [ChatGPT](https://chatgpt.com/) | <strong>场景：</strong>写作、调研和数据分析<br><strong>功能：</strong>回答问题、辅助撰写文本及分析上传文件。 |
 | [DeepSeek](https://chat.deepseek.com/) | <strong>场景：</strong>日常问答、写作与资料整理<br><strong>功能：</strong>提供智能对话、搜索及文件上传；具体能力因模式和服务状态而异。 |
