@@ -80,6 +80,7 @@
 | [Microsoft Copilot (Microsoft 365)](https://www.microsoft.com/en-us/copilot) | <strong>场景：</strong>工作文档、邮件和会议<br><strong>功能：</strong>在 Microsoft 365 应用及工作内容中提供 AI 辅助。 |
 | [Gemini for Google Workspace](https://workspace.google.com/solutions/ai/) | <strong>场景：</strong>在 Google Workspace 中撰写和整理工作内容<br><strong>功能：</strong>为 Gmail、Docs、Sheets 和 Slides 提供 AI 辅助。 |
 | [Manus](https://manus.im/) | <strong>场景：</strong>调研和多步骤成果制作<br><strong>功能：</strong>智能体可开展调研并创建文档、演示文稿和网站。 |
+| [remio](https://www.remio.ai/) | <strong>场景：</strong>结合工作资料做调研并制作可编辑的办公成果<br><strong>功能：</strong>在桌面端检索文件、会议、邮件和网页，生成 Word 文档、Excel 表格及 PowerPoint 演示文稿。 |
 | [Octop](https://github.com/TencentCloud/Octop) | <strong>场景：</strong>团队使用多个 AI 助手<br><strong>功能：</strong>自托管工作空间，支持多用户、多智能体、消息渠道与连接器。 |
 | [OpenClaw](https://github.com/openclaw/openclaw) | <strong>场景：</strong>通过消息渠道使用个人助手<br><strong>功能：</strong>自托管网关连接智能体、消息渠道和工具。 |
 | [豆包工作伙伴 · Doubao Work Companion](https://aily.feishu.cn/hc/1u7kleqg_3d5z9ttt) | <strong>场景：</strong>跟进团队讨论与任务<br><strong>功能：</strong>结合飞书消息、文档、会议和任务开展工作。 |
